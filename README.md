@@ -74,9 +74,3 @@ A maior parte dos meus projetos é privada; aqui fica a vitrine de como eu traba
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=PedroFeldmann&show_icons=true&count_private=true&hide_border=true&theme=github_dark" height="165" alt="Estatísticas do GitHub">
-
-</div>
