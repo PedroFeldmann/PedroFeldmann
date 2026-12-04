@@ -2,12 +2,27 @@
 
 # Olá, eu sou o Pedro 👋
 
-**Estudante de Engenharia de Software · gosto de projetar antes de programar**
+**Estagiário de Projetos no HUBINOVA · Engenharia de Software · rumo à gestão de projetos**
 
-Faço software com método: entender o problema, registrar as decisões (ADR), escrever requisitos testáveis e manter a arquitetura limpa.<br>
+Conduzo projetos do planejamento à entrega e uso a engenharia de software para decidir melhor: entender o problema, registrar decisões, escrever requisitos testáveis.<br>
 A maior parte dos meus projetos é privada, então aqui fica a vitrine do que estou construindo.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-augusto-feldmann-gomes-84710023b/)
+
 </div>
+
+---
+
+### 💼 Experiência
+
+**Estagiário de Projetos · HUBINOVA, Núcleo de Excelência e Inovação do [Grupo Natureza](https://www.instagram.com/grupo.natureza/)** · *atual*
+
+- À frente do meu primeiro projeto de inovação, do planejamento ao desenvolvimento da solução (em andamento).
+- Organizo atividades e etapas, tomo decisões com o time e busco alternativas quando os imprevistos aparecem.
+- Trabalho com autonomia para conduzir o projeto, com apoio e orientação da equipe.
+
+> *"Estar à frente de um projeto vai muito além de organizar atividades e cumprir etapas."*<br>
+> Meu depoimento no [Papo de Estagiário](https://www.instagram.com/p/DgfL-KDm-dT/) do Grupo Natureza.
 
 ---
 
@@ -33,12 +48,13 @@ A maior parte dos meus projetos é privada, então aqui fica a vitrine do que es
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 
-### 📐 Como eu trabalho
+### 📐 Como eu conduzo um projeto
 
-- **Decisão registrada:** *dado que… optamos por… ao custo de…*, num ADR.
-- **Requisito que dá para testar:** EARS para comportamento, cenário de qualidade com medida para desempenho e segurança.
-- **Regras protegidas:** o domínio não depende de framework, e o compilador ou um teste barra quem tentar.
-- **Teoria com prova prática:** cada conceito que uso fica ligado ao projeto onde foi aplicado.
+- **Escopo antes de tudo:** PRD com o problema, o porquê e o que fica fora.
+- **Decisão registrada:** *dado que… optamos por… ao custo de…*, num ADR, para o time saber por que algo foi feito.
+- **"Pronto" que dá para conferir:** critérios de aceite e requisitos testáveis, sem "rápido" nem "fácil" soltos.
+- **Riscos à vista:** o que pode dar errado é listado cedo, com plano B, porque imprevisto sempre aparece.
+- **Teoria com prova prática:** cada método que uso fica ligado ao projeto onde foi aplicado.
 
 <div align="center">
 
