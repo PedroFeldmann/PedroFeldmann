@@ -24,6 +24,17 @@ A maior parte dos meus projetos é privada, então aqui fica a vitrine do que es
 > *"Estar à frente de um projeto vai muito além de organizar atividades e cumprir etapas."*<br>
 > Meu depoimento no [Papo de Estagiário](https://www.instagram.com/p/DgfL-KDm-dT/) do Grupo Natureza.
 
+**Estagiário · BioCroma**, laboratório de análises genéticas · *2º sem. 2025 – jun. 2026*
+
+- Desenvolvi o sistema de fluxo de encomendas do laboratório: recepção, triagem e confirmação de pacotes de exames, usado por várias pessoas ao mesmo tempo em rede.
+- Migrei o banco de SQLite para PostgreSQL para aguentar o acesso simultâneo, com 5 perfis de acesso (incluindo somente leitura para uma unidade parceira).
+- Integrei rastreio dos Correios e da Gollog e a busca automática de exames no portal do laboratório, além da impressão de etiquetas.
+- Stack: Python, PySide6, PostgreSQL, Playwright, PyInstaller.
+
+**Desenvolvedor Freelancer**
+
+- **Verti:** sistema web de ordens de serviço em React + API REST, com login JWT e telas e rotas por perfil (gerente, fiscal, pedreiro).
+
 ---
 
 ### 🚧 No que estou trabalhando
@@ -33,7 +44,6 @@ A maior parte dos meus projetos é privada, então aqui fica a vitrine do que es
 | 🧠 | **[Segundo Cérebro de Engenharia](https://github.com/PedroFeldmann/segundo-cerebro-engenharia)** | ~110 notas em Obsidian ligadas aos meus projetos reais, com um verificador em Python que confere a ida e a volta de cada link |
 | 🎮 | **Jogo de sobrevivência em Unity 6** · *privado* | núcleo das regras em C# puro, isolado da engine (arquitetura hexagonal); specs em EARS, ADRs e testes |
 | 🎬 | **Pipeline automatizado de vídeos** · *privado* | roteiro → voz → animação → dublagem em 6 idiomas → publicação, com checagens automáticas antes de cada envio |
-| 🏗️ | **Verti** · *privado* | sistema de ordens de serviço em React + API REST, com permissões por perfil |
 | ☕ | **[Gerenciador de Projetos](https://github.com/PedroFeldmann/algoritimos_e_estrutura_de_dados_1_trabalho)** | app desktop em Java/JavaFX com PRD, 6 ADRs, testes e executável pronto |
 
 ### 🛠️ Ferramentas
