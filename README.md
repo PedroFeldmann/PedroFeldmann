@@ -31,7 +31,7 @@ A maior parte dos meus projetos é privada, então aqui fica a vitrine do que es
 - Integrei rastreio dos Correios e da Gollog e a busca automática de exames no portal do laboratório, além da impressão de etiquetas.
 - Stack: Python, PySide6, PostgreSQL, Playwright, PyInstaller.
 
-**Desenvolvedor Freelancer**
+**Freelancer**
 
 - **Verti:** sistema web de ordens de serviço em React + API REST, com login JWT e telas e rotas por perfil (gerente, fiscal, pedreiro).
 
