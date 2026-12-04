@@ -17,9 +17,9 @@ A maior parte dos meus projetos é privada, então aqui fica a vitrine do que es
 
 **Estagiário de Projetos · HUBINOVA, Núcleo de Excelência e Inovação do [Grupo Natureza](https://www.instagram.com/grupo.natureza/)** · *atual*
 
-- À frente do meu primeiro projeto de inovação, do planejamento ao desenvolvimento da solução (em andamento).
+- À frente de projetos de inovação, do planejamento ao desenvolvimento da solução.
 - Organizo atividades e etapas, tomo decisões com o time e busco alternativas quando os imprevistos aparecem.
-- Trabalho com autonomia para conduzir o projeto, com apoio e orientação da equipe.
+- Conduzo os projetos com autonomia, com apoio e orientação da equipe.
 
 > *"Estar à frente de um projeto vai muito além de organizar atividades e cumprir etapas."*<br>
 > Meu depoimento no [Papo de Estagiário](https://www.instagram.com/p/DgfL-KDm-dT/) do Grupo Natureza.
