@@ -24,7 +24,7 @@ A maior parte dos meus projetos é privada; aqui fica a vitrine de como eu traba
 > *"Estar à frente de um projeto vai muito além de organizar atividades e cumprir etapas."*<br>
 > Meu depoimento no [Papo de Estagiário](https://www.instagram.com/p/DgfL-KDm-dT/) do Grupo Natureza.
 
-**Estagiário · BioCroma**, laboratório de análises genéticas · *2º sem. 2025 – jun. 2026*
+**Estagiário · BioCroma**, laboratório de análises genéticas · *fev. 2025 – set. 2026*
 
 - Mapeei o fluxo de encomendas de exames (recepção, triagem e confirmação) e desenvolvi o sistema que organiza esse processo para várias pessoas ao mesmo tempo.
 - Identifiquei o gargalo do uso simultâneo e conduzi a migração do banco de dados para PostgreSQL.
